@@ -1,3 +1,6 @@
+![](http://i.imgur.com/cTLOg6T.jpg)
+
+
 Drawdio or the piano circuit is a circuit with which you can convert almost anything into a theremin.
 The original circuit is based on work by Jay Silver in the Lifelong Kindergarten group at the MIT Media Lab. (http://web.media.mit.edu/~silver/drawdio/) and released under Creative Commons (attribution share alike) license.
 
